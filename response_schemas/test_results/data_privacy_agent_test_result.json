@@ -1,0 +1,24 @@
+{
+  "agent_name": "Data Privacy Agent",
+  "agent_id": "698714b9a4a9a60ad5d1a032",
+  "test_message": "Evaluate data access logs showing employee E-3342 accessed 500 customer social security numbers without documented business justification, violating data minimization policy.",
+  "expected_purpose": "Evaluate data handling for privacy violations",
+  "timestamp": "2026-02-07T10:35:13.564433",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Unauthorized Access",
+      "data_type": "PII",
+      "affected_records": 500,
+      "policy_reference": "Data Minimization Policy; GDPR Article 5",
+      "severity": "High"
+    },
+    "metadata": {
+      "agent_name": "Data Privacy Agent",
+      "timestamp": "2023-10-07T12:34:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"violation_type\": \"Unauthorized Access\",\n    \"data_type\": \"PII\",\n    \"affected_records\": 500,\n    \"policy_reference\": \"Data Minimization Policy; GDPR Article 5\",\n    \"severity\": \"High\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Data Privacy Agent\",\n    \"timestamp\": \"2023-10-07T12:34:56Z\"\n  }\n}"
+}

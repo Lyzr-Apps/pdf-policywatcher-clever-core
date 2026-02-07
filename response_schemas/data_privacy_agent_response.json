@@ -1,0 +1,52 @@
+{
+  "agent_name": "Data Privacy Agent",
+  "agent_id": "698714b9a4a9a60ad5d1a032",
+  "agent_purpose": "data_privacy",
+  "description": "Evaluates data handling practices to identify privacy violations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "violation_type": "string",
+      "data_type": "string",
+      "affected_records": "number",
+      "policy_reference": "string",
+      "severity": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Unauthorized Access",
+      "data_type": "PII",
+      "affected_records": 500,
+      "policy_reference": "Data Minimization Policy; GDPR Article 5",
+      "severity": "High"
+    },
+    "metadata": {
+      "agent_name": "Data Privacy Agent",
+      "timestamp": "2023-10-07T12:34:56Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:35:13.565088",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Unauthorized Access",
+      "data_type": "PII",
+      "affected_records": 500,
+      "policy_reference": "Data Minimization Policy; GDPR Article 5",
+      "severity": "High"
+    },
+    "metadata": {
+      "agent_name": "Data Privacy Agent",
+      "timestamp": "2023-10-07T12:34:56Z"
+    }
+  },
+  "test_passed": true
+}

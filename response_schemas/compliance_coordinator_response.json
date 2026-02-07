@@ -1,0 +1,58 @@
+{
+  "agent_name": "Compliance Coordinator",
+  "agent_id": "698714cc7cb8b4b07064bd31",
+  "agent_purpose": "compliance_coordination",
+  "description": "Orchestrates compliance analysis and aggregates violations from sub-agents",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "total_violations": "number",
+      "violations_by_category": {
+        "financial": "number",
+        "hr": "number",
+        "data_privacy": "number"
+      },
+      "scan_status": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "total_violations": 12,
+      "violations_by_category": {
+        "financial": 5,
+        "hr": 3,
+        "data_privacy": 4
+      },
+      "scan_status": "Completed"
+    },
+    "metadata": {
+      "agent_name": "Compliance Coordinator",
+      "timestamp": "2023-10-03T13:52:14Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:36:39.155043",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "total_violations": 12,
+      "violations_by_category": {
+        "financial": 5,
+        "hr": 3,
+        "data_privacy": 4
+      },
+      "scan_status": "Completed"
+    },
+    "metadata": {
+      "agent_name": "Compliance Coordinator",
+      "timestamp": "2023-10-03T13:52:14Z"
+    }
+  },
+  "test_passed": true
+}

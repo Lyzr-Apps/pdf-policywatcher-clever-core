@@ -1,0 +1,52 @@
+{
+  "agent_name": "HR Compliance Agent",
+  "agent_id": "698714a8fab98c022744c8de",
+  "agent_purpose": "hr_compliance",
+  "description": "Reviews employee records against HR policies to detect violations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "violation_type": "string",
+      "employee_id": "string",
+      "policy_reference": "string",
+      "severity": "string",
+      "department": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Training Gap",
+      "employee_id": "E-7821",
+      "policy_reference": "HR Policy Section 5.3 - Mandatory Training Compliance",
+      "severity": "High",
+      "department": "Not Specified or General"
+    },
+    "metadata": {
+      "agent_name": "HR Compliance Agent",
+      "timestamp": "2023-11-24T11:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:35:07.190658",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Training Gap",
+      "employee_id": "E-7821",
+      "policy_reference": "HR Policy Section 5.3 - Mandatory Training Compliance",
+      "severity": "High",
+      "department": "Not Specified or General"
+    },
+    "metadata": {
+      "agent_name": "HR Compliance Agent",
+      "timestamp": "2023-11-24T11:45:00Z"
+    }
+  },
+  "test_passed": true
+}

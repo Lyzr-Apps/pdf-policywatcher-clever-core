@@ -1,0 +1,24 @@
+{
+  "agent_name": "HR Compliance Agent",
+  "agent_id": "698714a8fab98c022744c8de",
+  "test_message": "Review employee record E-7821 who has not completed mandatory sexual harassment training within the required 30-day onboarding period, currently at day 45 of employment.",
+  "expected_purpose": "Review employee records for policy violations",
+  "timestamp": "2026-02-07T10:35:07.189813",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Training Gap",
+      "employee_id": "E-7821",
+      "policy_reference": "HR Policy Section 5.3 - Mandatory Training Compliance",
+      "severity": "High",
+      "department": "Not Specified or General"
+    },
+    "metadata": {
+      "agent_name": "HR Compliance Agent",
+      "timestamp": "2023-11-24T11:45:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"violation_type\": \"Training Gap\",\n    \"employee_id\": \"E-7821\",\n    \"policy_reference\": \"HR Policy Section 5.3 - Mandatory Training Compliance\",\n    \"severity\": \"High\",\n    \"department\": \"Not Specified or General\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"HR Compliance Agent\",\n    \"timestamp\": \"2023-11-24T11:45:00Z\"\n  }\n}"
+}

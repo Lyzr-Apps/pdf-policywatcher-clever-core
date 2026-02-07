@@ -1,0 +1,32 @@
+{
+  "agent_name": "Policy Ingestion Agent",
+  "agent_id": "6987147363a302c065bb2eb0",
+  "test_message": "Extract compliance rules from the uploaded Financial Compliance Policy document including spending limits, approval thresholds, and regulatory requirements.",
+  "expected_purpose": "Extract compliance rules from policy documents",
+  "timestamp": "2026-02-07T10:34:54.751645",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "extracted_rules": [
+        "All financial transactions must be documented and reported within 30 days",
+        "Spending limit for departmental purchases is set at $10,000",
+        "Transactions exceeding $10,000 require managerial approval",
+        "Quarterly financial audits are mandatory",
+        "Adherence to the Sarbanes-Oxley Act is required"
+      ],
+      "policy_type": "Financial",
+      "thresholds": {
+        "spending_limit": "$10,000",
+        "reporting_period": "30 days"
+      },
+      "rule_count": 5
+    },
+    "metadata": {
+      "agent_name": "Policy Ingestion Agent",
+      "timestamp": "2023-10-06T12:34:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"extracted_rules\": [\n      \"All financial transactions must be documented and reported within 30 days\",\n      \"Spending limit for departmental purchases is set at $10,000\",\n      \"Transactions exceeding $10,000 require managerial approval\",\n      \"Quarterly financial audits are mandatory\",\n      \"Adherence to the Sarbanes-Oxley Act is required\"\n    ],\n    \"policy_type\": \"Financial\",\n    \"thresholds\": {\n      \"spending_limit\": \"$10,000\",\n      \"reporting_period\": \"30 days\"\n    },\n    \"rule_count\": 5\n  },\n  \"metadata\": {\n    \"agent_name\": \"Policy Ingestion Agent\",\n    \"timestamp\": \"2023-10-06T12:34:56Z\"\n  }\n}"
+}

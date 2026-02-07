@@ -1,0 +1,24 @@
+{
+  "agent_name": "Financial Compliance Agent",
+  "agent_id": "698714997cb8b4b07064bd2e",
+  "test_message": "Analyze transaction T-10245 for $50,000 submitted by employee E-4523 without VP approval against the spending policy requiring VP approval for amounts over $25,000.",
+  "expected_purpose": "Analyze financial transactions for violations",
+  "timestamp": "2026-02-07T10:35:00.991449",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Approval Breach",
+      "transaction_id": "T-10245",
+      "amount": 50000.0,
+      "policy_reference": "Spending Policy, Section 3.2: Transactions over $25,000 require VP approval",
+      "severity": "High"
+    },
+    "metadata": {
+      "agent_name": "Financial Compliance Agent",
+      "timestamp": "2023-10-07T10:21:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"violation_type\": \"Approval Breach\",\n    \"transaction_id\": \"T-10245\",\n    \"amount\": 50000.00,\n    \"policy_reference\": \"Spending Policy, Section 3.2: Transactions over $25,000 require VP approval\",\n    \"severity\": \"High\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Financial Compliance Agent\",\n    \"timestamp\": \"2023-10-07T10:21:00Z\"\n  }\n}"
+}

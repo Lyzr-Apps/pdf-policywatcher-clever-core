@@ -1,0 +1,26 @@
+{
+  "agent_name": "Compliance Coordinator",
+  "agent_id": "698714cc7cb8b4b07064bd31",
+  "test_message": "Run a complete compliance scan across all databases for the period January 1-31, 2026. Analyze financial transactions, employee records, and data access logs against all uploaded policies.",
+  "expected_purpose": "Orchestrate compliance analysis and aggregate violations",
+  "timestamp": "2026-02-07T10:36:39.154442",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "total_violations": 12,
+      "violations_by_category": {
+        "financial": 5,
+        "hr": 3,
+        "data_privacy": 4
+      },
+      "scan_status": "Completed"
+    },
+    "metadata": {
+      "agent_name": "Compliance Coordinator",
+      "timestamp": "2023-10-03T13:52:14Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"total_violations\": 12,\n    \"violations_by_category\": {\n      \"financial\": 5,\n      \"hr\": 3,\n      \"data_privacy\": 4\n    },\n    \"scan_status\": \"Completed\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Compliance Coordinator\",\n    \"timestamp\": \"2023-10-03T13:52:14Z\"\n  }\n}"
+}

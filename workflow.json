@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Compliance Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "policy_ingestion_agent",
+      "type": "Agent",
+      "label": "Policy Ingestion Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987147363a302c065bb2eb0"
+    },
+    {
+      "id": "compliance_coordinator",
+      "type": "Agent",
+      "label": "Compliance Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "698714cc7cb8b4b07064bd31"
+    },
+    {
+      "id": "financial_compliance_agent",
+      "type": "Agent",
+      "label": "Financial Compliance Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698714997cb8b4b07064bd2e"
+    },
+    {
+      "id": "hr_compliance_agent",
+      "type": "Agent",
+      "label": "HR Compliance Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698714a8fab98c022744c8de"
+    },
+    {
+      "id": "data_privacy_agent",
+      "type": "Agent",
+      "label": "Data Privacy Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698714b9a4a9a60ad5d1a032"
+    },
+    {
+      "id": "notification_audit_agent",
+      "type": "Agent",
+      "label": "Notification & Audit Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698714dfac656e12d31c5212"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Compliance Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "policy_ingestion_agent"
+    },
+    {
+      "source": "policy_ingestion_agent",
+      "target": "compliance_coordinator"
+    },
+    {
+      "source": "compliance_coordinator",
+      "target": "financial_compliance_agent"
+    },
+    {
+      "source": "compliance_coordinator",
+      "target": "hr_compliance_agent"
+    },
+    {
+      "source": "compliance_coordinator",
+      "target": "data_privacy_agent"
+    },
+    {
+      "source": "compliance_coordinator",
+      "target": "notification_audit_agent"
+    },
+    {
+      "source": "financial_compliance_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "hr_compliance_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "data_privacy_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "notification_audit_agent",
+      "target": "output_node"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "agent_name": "Financial Compliance Agent",
+  "agent_id": "698714997cb8b4b07064bd2e",
+  "agent_purpose": "financial_compliance",
+  "description": "Analyzes financial transactions against financial compliance policies to identify violations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "violation_type": "string",
+      "transaction_id": "string",
+      "amount": "number",
+      "policy_reference": "string",
+      "severity": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Approval Breach",
+      "transaction_id": "T-10245",
+      "amount": 50000.0,
+      "policy_reference": "Spending Policy, Section 3.2: Transactions over $25,000 require VP approval",
+      "severity": "High"
+    },
+    "metadata": {
+      "agent_name": "Financial Compliance Agent",
+      "timestamp": "2023-10-07T10:21:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:35:00.991981",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "violation_type": "Approval Breach",
+      "transaction_id": "T-10245",
+      "amount": 50000.0,
+      "policy_reference": "Spending Policy, Section 3.2: Transactions over $25,000 require VP approval",
+      "severity": "High"
+    },
+    "metadata": {
+      "agent_name": "Financial Compliance Agent",
+      "timestamp": "2023-10-07T10:21:00Z"
+    }
+  },
+  "test_passed": true
+}

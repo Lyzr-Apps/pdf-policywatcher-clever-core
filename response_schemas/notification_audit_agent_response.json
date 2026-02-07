@@ -1,0 +1,57 @@
+{
+  "agent_name": "Notification & Audit Agent",
+  "agent_id": "698714dfac656e12d31c5212",
+  "agent_purpose": "notification_audit",
+  "description": "Sends notifications for violations and maintains audit trails",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "notification_sent": "boolean",
+      "recipients": [
+        "string"
+      ],
+      "audit_log_id": "string",
+      "timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "notification_sent": true,
+      "recipients": [
+        "hr@company.com",
+        "compliance@company.com"
+      ],
+      "audit_log_id": "audit-123456789",
+      "timestamp": "2023-10-03T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Notification & Audit Agent",
+      "timestamp": "2023-10-03T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:35:41.968741",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "notification_sent": true,
+      "recipients": [
+        "hr@company.com",
+        "compliance@company.com"
+      ],
+      "audit_log_id": "audit-123456789",
+      "timestamp": "2023-10-03T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Notification & Audit Agent",
+      "timestamp": "2023-10-03T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
